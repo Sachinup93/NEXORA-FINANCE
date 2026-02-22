@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nexora Finance | EMI Calculator</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<nav class="navbar">
+  <div class="logo">NEXORA <span>FINANCE</span></div>
+  <ul class="nav-links">
+    <li><a href="#calculator">EMI Calculator</a></li>
+    <li><a href="#amortization">Amortization</a></li>
+    <li><a href="#loanGuide">Loan Guide</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <h1>Plan Your Loans Smartly</h1>
+  <p>Professional EMI Calculator for Smart Financial Planning</p>
+</section>
+
+<div class="main-container">
+
+  <!-- CALCULATOR -->
+  <section id="calculator" class="calculator-card">
+
+    <div class="tabs">
+      <button data-loan="home" class="active">Home Loan</button>
+      <button data-loan="car">Car Loan</button>
+      <button data-loan="education">Education Loan</button>
+      <button data-loan="personal">Personal Loan</button>
+    </div>
+
+    <div id="interestInfo" class="info-box"></div>
+
+    <input type="number" id="amount" placeholder="Loan Amount (₹)">
+    <input type="number" id="interest" placeholder="Interest Rate (%)">
+    <input type="number" id="tenure" placeholder="Tenure (Years)">
+
+    <button class="calculate">Calculate EMI</button>
+
+    <div id="result" class="result-box"></div>
+
+    <div class="action-buttons">
+      <button class="share-btn">WhatsApp</button>
+      <button class="excel-btn">Download Excel</button>
+    </div>
+
+  </section>
+
+  <!-- AMORTIZATION -->
+  <section id="amortization">
+    <h2>Amortization Schedule</h2>
+    <div id="schedule"></div>
+  </section>
+
+  <!-- LOAN GUIDE -->
+  <section id="loanGuide">
+    <h2>Loan Guide</h2>
+    <div id="blogContent" class="blog-box"></div>
+  </section>
+
+</div>
+
+<footer>
+  © 2026 Nexora Finance Pvt Ltd | RBI Compliant | Secure & Trusted
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
